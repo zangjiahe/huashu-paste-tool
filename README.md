@@ -11,3 +11,7 @@
 ## 构建
 用 Visual Studio 2022 打开 Huashu.sln 编译。
 
+
+## License
+MIT
+
